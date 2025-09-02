@@ -4,6 +4,8 @@ object OPmatematicas {
     fun restar(valor1: Int,valor2: Int):Int{
         return  valor1-valor2
     }
+
+
     fun sumar(valor1: Int,valor2: Int):Int{
         return  valor1+valor2
     }
