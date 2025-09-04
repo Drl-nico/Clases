@@ -4,8 +4,6 @@ object OPmatematicas {
     fun restar(valor1: Int,valor2: Int):Int{
         return  valor1-valor2
     }
-
-
     fun sumar(valor1: Int,valor2: Int):Int{
         return  valor1+valor2
     }
@@ -17,7 +15,7 @@ object OPmatematicas {
             valor1/valor2
         }catch (e:ArithmeticException){
             println("error dividir cero")
-            0
+            return 0
         }finally {
             println("Finally")
         }
